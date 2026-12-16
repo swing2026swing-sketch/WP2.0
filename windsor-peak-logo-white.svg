@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 88" role="img" aria-label="Windsor Peak">
+  <g fill="none" stroke="#ffffff" stroke-width="1.25" opacity=".96" stroke-linecap="square">
+    <path d="M91 27 L155 5 L219 27"/>
+    <path d="M105 28 L155 11 L205 28"/>
+    <path d="M118 29 L155 17 L192 29"/>
+    <path d="M131 30 L155 23 L179 30"/>
+    <path d="M143 31 L155 28 L167 31"/>
+    <path d="M61 75 H249" opacity=".7"/>
+  </g>
+  <text x="155" y="62" text-anchor="middle" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="3.1">WINDSOR PEAK</text>
+</svg>
